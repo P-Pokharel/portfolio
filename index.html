@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pratyush Pokharel — Backend Engineer</title>
+  <meta name="description" content="Pratyush Pokharel, backend engineer in Nepal. Python, Django REST, FastAPI, PostgreSQL, Redis and Azure, with a growing habit of rewriting things in Rust.">
+  <meta name="author" content="Pratyush Pokharel">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pratyush Pokharel — Backend Engineer">
+  <meta property="og:description" content="I build backends that are boring in the best way: fast, reliable and easy to reason about.">
+  <meta name="theme-color" content="#FFF4D6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Caveat:wght@600&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-nav">
+    <nav class="container site-nav__inner" aria-label="Main">
+      <a class="logo" href="#about">Pratyush<span class="logo__dot">.</span></a>
+      <div class="site-nav__links">
+        <a class="pill" href="#skills">Skills</a>
+        <a class="pill" href="#projects">Projects</a>
+        <a class="pill" href="#experience">Experience</a>
+        <a class="btn btn--primary" href="assets/Pratyush_Pokharel_CV.pdf" download>
+          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg>
+          Download CV
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+
+    <!-- Hero -->
+    <section id="about" class="hero">
+      <p class="scribble hero__hello">nice to meet you!</p>
+      <h1 class="hero__title">I'm Pratyush. I build backends that are <span class="highlight">boring</span> in the best way.</h1>
+      <p class="hero__lede">Backend engineer working in Python and Rust. I like event-driven systems, message queues and making slow APIs fast, with Django, FastAPI, PostgreSQL, Redis and Azure. When I want to learn something properly, I build it again in Rust.</p>
+      <ul class="facts" aria-label="Quick facts">
+        <li class="fact"><b>Based in</b> Bhaktapur, Nepal</li>
+        <li class="fact"><b>Shipping since</b> 2025</li>
+        <li class="fact"><b>Focus</b> Backend · Python &amp; Rust</li>
+        <li class="fact fact--status">● [Open to work]</li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section--ruled" aria-labelledby="skills-title">
+      <div class="section__head">
+        <h2 id="skills-title" class="section__title">Skills</h2>
+        <span class="scribble">things people ask me to fix</span>
+      </div>
+
+      <div class="grid grid--skills">
+        <article class="card reveal bg-indigo">
+          <h3 class="card__title">Backend &amp; APIs</h3>
+          <ul class="chips">
+            <li>Python</li><li>Django REST Framework</li><li>FastAPI</li><li>Pydantic</li><li>SQLAlchemy + Alembic</li><li>JWT auth</li><li>pytest</li>
+          </ul>
+        </article>
+        <article class="card reveal bg-mint">
+          <h3 class="card__title">Rust</h3>
+          <ul class="chips">
+            <li>Actix Web</li><li>Axum</li><li>Tokio</li><li>SQLx</li><li>Dioxus</li><li>Ratatui</li>
+          </ul>
+        </article>
+        <article class="card reveal bg-peach">
+          <h3 class="card__title">Data</h3>
+          <ul class="chips">
+            <li>PostgreSQL</li><li>MongoDB</li><li>Azure Cosmos DB</li><li>Redis</li><li>Query tuning</li><li>Data migrations</li>
+          </ul>
+        </article>
+        <article class="card reveal bg-butter">
+          <h3 class="card__title">Azure &amp; messaging</h3>
+          <ul class="chips">
+            <li>Azure Functions</li><li>Service Bus</li><li>IoT Hub &amp; DPS</li><li>Web PubSub</li><li>API Management</li><li>RabbitMQ</li><li>WebSockets</li><li>MQTT</li>
+          </ul>
+        </article>
+        <article class="card reveal bg-indigo">
+          <h3 class="card__title">DevOps</h3>
+          <ul class="chips">
+            <li>Docker</li><li>Azure Pipelines CI/CD</li><li>Linux</li><li>Git</li><li>Nginx</li><li>Gunicorn</li>
+          </ul>
+        </article>
+        <article class="card reveal bg-mint">
+          <h3 class="card__title">Frontend</h3>
+          <ul class="chips">
+            <li>React</li><li>TypeScript</li><li>Material UI</li><li>Tailwind CSS</li><li>Vite</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="section__head">
+        <h2 id="projects-title" class="section__title">Projects</h2>
+        <span class="scribble">mostly not broken</span>
+        <a class="arrow-link section__head-link" href="https://github.com/P-Pokharel" rel="me noopener">
+          More on GitHub
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+        </a>
+      </div>
+
+      <div class="grid grid--projects">
+        <article class="card project reveal bg-butter">
+          <div class="project__meta"><span class="project__num">01</span><span class="badge">in progress</span></div>
+          <h4 class="project__title">Database backup service</h4>
+          <p>A self-hosted backup service in Rust. So far: user accounts with Argon2 auth, an audit log and SQLite migrations.</p>
+          <ul class="chips chips--sm"><li>Rust</li><li>Axum</li><li>SQLx</li></ul>
+        </article>
+        <article class="card project reveal bg-indigo">
+          <div class="project__meta"><span class="project__num">02</span></div>
+          <h4 class="project__title">Terminal Tetris</h4>
+          <p>Tetris in the terminal, with a hand-rolled xorshift RNG, rotation, line clears, scoring and restart.</p>
+          <ul class="chips chips--sm"><li>Rust</li><li>Ratatui</li><li>crossterm</li></ul>
+        </article>
+        <article class="card project reveal bg-peach">
+          <div class="project__meta"><span class="project__num">03</span><span class="badge">in progress</span></div>
+          <h4 class="project__title">Online classes platform</h4>
+          <p>Courses, teachers and student enrolment with JWT auth. Live classes over WebRTC come next.</p>
+          <ul class="chips chips--sm"><li>FastAPI</li><li>SQLAlchemy 2</li><li>Alembic</li><li>pytest</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section section--last" aria-labelledby="experience-title">
+      <div class="section__head">
+        <h2 id="experience-title" class="section__title">Experience</h2>
+        <span class="scribble">where I've kept the lights on</span>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item">
+          <div class="timeline__rail">
+            <span class="timeline__logo bg-butter tilt-left" aria-hidden="true">BK</span>
+          </div>
+          <div class="timeline__body">
+            <div class="timeline__role">
+              <h3>Associate Python Developer</h3>
+            </div>
+            <p class="timeline__org">Bitskraft Nepal · Full-time</p>
+            <p class="timeline__meta">2025 – Present<br>Naxal, Kathmandu</p>
+            <ul class="timeline__points">
+              <li>Built payment-notification APIs to the NCHL and Fonepay specifications, using FastAPI on Azure Functions behind API Management, with RabbitMQ decoupling ingress from egress.</li>
+              <li>Moved notification delivery from HTTP to WebSockets, cutting response time by 50%, and added Redis caching to cut database queries and latency.</li>
+              <li>Main backend developer on the Koili admin portal (Django REST Framework): token-based login and password reset, device and inventory APIs that replaced manual scripts, and scheduled reports for finance and management.</li>
+              <li>Kept bank systems and internal services in sync with Azure Service Bus and change-data-capture, and ran data migrations, including MongoDB to Azure Cosmos DB, without disrupting users.</li>
+              <li>Managed dev, staging and production servers and databases, and built CI/CD pipelines that build, test and deploy in Docker.</li>
+              <li>Worked with teams at several banks on deployments and upgrades, and researched how Fonepay and NCHL settle payments through banks.</li>
+              <li>Rewriting performance-critical services in Rust (Actix Web) and the admin frontend in Dioxus.</li>
+              <li>Mentored and onboarded interns.</li>
+            </ul>
+            <p class="timeline__skills"><b>Skills:</b>
+              <span>Python</span><span>Django REST</span><span>FastAPI</span><span>RabbitMQ</span><span>Redis</span><span>PostgreSQL</span><span>MongoDB</span><span>Azure</span><span>Docker</span><span>Rust</span>
+            </p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- Contact -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__pitch">
+          <h2 class="footer__title">Got a flaky webhook<br>or a job opening?</h2>
+          <p>Either works. My CV has the full story.</p>
+        </div>
+        <div class="footer__actions">
+          <a class="btn btn--big" href="assets/Pratyush_Pokharel_CV.pdf" download>
+            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg>
+            Download my CV (PDF)
+          </a>
+          <div class="email">
+            <a class="email__link" href="mailto:pratyush.pokharel77@gmail.com">pratyush.pokharel77@gmail.com</a>
+            <button class="email__copy" type="button" data-copy="pratyush.pokharel77@gmail.com" hidden>Copy</button>
+          </div>
+          <div class="socials">
+            <a href="https://linkedin.com/in/p-pokharel" rel="me noopener">LinkedIn</a>
+            <a href="https://github.com/P-Pokharel" rel="me noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Pratyush Pokharel. No servers were harmed.</span>
+        <a href="#about">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <p class="sr-only" role="status" aria-live="polite" data-toast></p>
+</body>
+</html>
